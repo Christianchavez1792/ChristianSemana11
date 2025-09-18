@@ -1,0 +1,181 @@
+body {
+    font-family: "Josefin Sans", sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container {
+    background-color: rgb(14, 73, 163);
+    width: 100%;
+}
+
+.seccion-nuevatarea {
+    padding-bottom: 50px;
+}
+
+.tituloseccion {
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.form {
+    margin: auto;
+    width: 60%;
+    color: white;
+    font-size: 20px;
+}
+
+.input-tarea {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input {
+    border-radius: 10px;
+    height: 30px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 14px;
+    outline: none;
+    box-shadow: none;
+    border: white 1px solid;
+}
+
+.btn-agregar {
+    padding: 10px 30px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    background-color: rgb(157, 204, 226);
+    border-radius: 10px;
+    outline: none;
+    box-shadow: none;
+    border: rgb(157, 204, 226) 1px solid;
+}
+
+.btn-agregar:active {
+    background-color: white;
+    border: white 1px solid;
+}
+
+
+.tareas {
+    background-color: rgb(243, 243, 243);
+    width: 100%;
+    border-top-left-radius: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.seccion-tareas {
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.tarea {
+    background-color: white;
+    padding: 10px 20px 20px 25px;
+    width: 70%;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 2px 2px rgb(14, 73, 163);
+}
+
+.tarea h3 {
+    color: rgb(14, 73, 163);
+    height: 30px;
+}
+
+.tarea p {
+    width: 80%;
+    margin: auto;
+    box-sizing: border-box;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.tarea-footer {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tarea span {
+    display: flex;
+    align-items: start;
+}
+
+.acciones {
+    display: flex;
+    gap: 5px;
+}
+
+.tarea button {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(230, 230, 230);
+    border: rgb(230, 230, 230) 1px solid;
+}
+
+.tarea button:active {
+    background-color: rgb(157, 204, 226);
+    border: rgb(157, 204, 226) 1px solid;
+}
+
+.edit {
+    display: flex;
+    gap: 50px;
+}
+
+.edit-title {
+    display: block;
+    width: 60%;
+    height: 30px;
+    margin: auto;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 14px;
+    text-align: center;
+    background-color: rgb(230, 230, 230);
+    border: rgb(230, 230, 230) 1px solid;
+    border-radius: 20px;
+    outline: none;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+.edit-description {
+    display: block;
+    width: 80%;
+    height: 90px;
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 14px;
+    text-align: center;
+    background-color: rgb(230, 230, 230);
+    border: rgb(230, 230, 230) 1px solid;
+    border-radius: 20px;
+    outline: none;
+    box-shadow: none;
+    box-sizing: border-box;
+}
+
+@media screen and (min-width: 1200px) {
+    body {
+        width: 40%;
+        margin: auto;
+    }
+}

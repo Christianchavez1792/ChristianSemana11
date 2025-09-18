@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="./index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <section class="seccion-nuevatarea">
+            <div class="tituloseccion">
+                <h1>ToDo List</h1>
+            </div>
+            <form id="taskForm" class="form">
+                <div class="input-tarea">
+                    <label>Nueva Tarea</label>
+                    <input type="text" class="input" id="taskInput" placeholder="Añade una tarea" required />
+                </div>
+                <br>
+                <div class="input-tarea">
+                    <label>Detalle</label>
+                    <textarea class="input" id="AreaInput" placeholder="Detalla tu Tarea" required></textarea>
+                </div>
+                <br>
+                <br>
+                <div>
+                    <button type="submit" class="btn-agregar">Añadir tarea</button>
+            </form>
+        </section>
+        <section class="tareas">
+            <div>
+                <h1>Tus Tareas</h1>
+            </div>
+            <div id="seccion-tareas" class="seccion-tareas"></div>
+        </section>
+    </div>
+    <script src="./app.js"></script>
+</body>
+
+</html>
